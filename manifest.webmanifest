@@ -1,0 +1,10 @@
+{
+  "name": "Sottobanco: tornei e obiettivi segreti",
+  "short_name": "Sottobanco",
+  "lang": "it",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eceef5",
+  "theme_color": "#eceef5",
+  "icons": [{ "src": "icona.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
